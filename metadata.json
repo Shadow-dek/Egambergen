@@ -1,0 +1,8 @@
+{
+  "name": "Edu Ai Planner",
+  "description": "Smart AI-powered study planning and academic management system for students and lifelong learners.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
